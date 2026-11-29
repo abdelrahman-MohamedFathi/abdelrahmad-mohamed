@@ -1,3 +1,9 @@
+
+<div align="center">
+  <img src="./github-banner.png" width="100%" alt="Abdelrahman Mohamed - Software Engineer Banner" />
+</div>
+
+<br>
 <div align="center">
 
 # Hi, I'm Abdelrahman Mohamed 👋
