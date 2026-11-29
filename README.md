@@ -2,9 +2,9 @@
 
 # Hi, I'm Abdelrahman Mohamed 👋
 
-### Software Engineer | .NET Backend Developer
+## Software Engineer | Building Reliable Software Solutions
 
-Focused on building reliable backend systems, designing clean APIs, and working with databases to solve real-world problems.
+I build software solutions with a focus on clean code, maintainable architecture, and solving real-world problems.
 
 <p align="center">
   <a href="mailto:2abdelrhman00mohamed4@gmail.com">
@@ -23,12 +23,12 @@ Focused on building reliable backend systems, designing clean APIs, and working 
 ---
 ## About Me
 
-I'm a Software Engineer who enjoys building software, solving problems, and continuously learning new technologies.
+I'm a Software Engineer interested in building reliable, maintainable, and well-structured software solutions.
 
-- I'm continuously improving my knowledge of **Web APIs, SOLID principles, design patterns, and system design**.
-- I enjoy exploring how databases work under the hood, including **query execution and optimization**.
-- I've worked across **software development, Power Platform, and collaborative projects**.
-- My goal is to design, build, and maintain **reliable, well-structured software**.
+- Experienced in software development across backend, frontend, and low-code platforms.
+- Worked on real-world projects involving web development, business applications, and database-driven systems.
+- Interested in software architecture, clean code, design patterns, and system design.
+- Continuously strengthening my engineering fundamentals and problem-solving skills.
 
 <br>
 
@@ -67,6 +67,6 @@ I'm a Software Engineer who enjoys building software, solving problems, and cont
 
 ### Thanks for visiting my profile!
 
-*Always learning. Always building. Always improving.*
+*Building better software through continuous learning and engineering practice.*
 
 </div>
