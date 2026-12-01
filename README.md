@@ -1,16 +1,9 @@
 
 <div align="center">
-  <img src="./github-banner.jpeg" width="100%" alt="Abdelrahman Mohamed - Software Engineer Banner" />
+  <img src="./github-banner0.jpeg" width="100%" alt="Abdelrahman Mohamed - Software Engineer Banner" />
 </div>
 
 <br>
-<div align="center">
-
-# Hi, I'm Abdelrahman Mohamed 👋
-
-## Software Engineer | Building Reliable Software Solutions
-
-I build software solutions with a focus on clean code, maintainable architecture, and solving real-world problems.
 
 <p align="center">
   <a href="mailto:2abdelrhman00mohamed4@gmail.com">
@@ -21,6 +14,9 @@ I build software solutions with a focus on clean code, maintainable architecture
   </a>
   <a href="https://discord.com/users/981345155162468362">
     <img src="https://img.icons8.com/color/96/000000/discord-logo.png" width="42" alt="Discord" />
+  </a>
+    <a href="https://wa.me/201129015244">
+    <img src="https://img.icons8.com/color/96/000000/whatsapp.png" width="42" alt="WhatsApp" />
   </a>
 </p>
 
