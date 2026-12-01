@@ -5,20 +5,25 @@
 
 <br>
 
+
 <p align="center">
   <a href="mailto:2abdelrhman00mohamed4@gmail.com">
     <img src="https://img.icons8.com/color/96/000000/gmail.png" width="42" alt="Email" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/abdelrhman-mohamed-fathi/">
     <img src="https://img.icons8.com/color/96/000000/linkedin.png" width="42" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://wa.me/201129015244">
+    <img src="https://img.icons8.com/color/96/000000/whatsapp.png" width="42" alt="WhatsApp" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/users/981345155162468362">
     <img src="https://img.icons8.com/color/96/000000/discord-logo.png" width="42" alt="Discord" />
   </a>
-    <a href="https://wa.me/201129015244">
-    <img src="https://img.icons8.com/color/96/000000/whatsapp.png" width="42" alt="WhatsApp" />
-  </a>
 </p>
+
 
 </div>
 
